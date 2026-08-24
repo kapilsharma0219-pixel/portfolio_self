@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kapil Sharma — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav-wrap">
+  <nav class="nav">
+    <a href="#home" class="logo">KS<span class="dot">.</span></a>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link active" data-nav>Home</a></li>
+      <li><a href="#about" class="nav-link" data-nav>About</a></li>
+      <li><a href="#skills" class="nav-link" data-nav>Skills</a></li>
+      <li><a href="#projects" class="nav-link" data-nav>Projects</a></li>
+      <li><a href="#contact" class="nav-link" data-nav>Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="toggle-icon">🌙</span>
+      </button>
+      <button class="nav-burger" id="nav-burger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow reveal">// currently learning &amp; building</p>
+    <h1 class="hero-title reveal">
+      Hi, I'm <span class="highlight">Kapil Sharma</span>.<br>
+      I build with code and AI.
+    </h1>
+    <p class="hero-sub reveal">
+      A B.Tech CSE (AI &amp; ML) student at GLA University, passionate about
+      artificial intelligence, software development, and problem-solving.
+      I enjoy building real-world projects and sharpening my Data Structures
+      and Algorithms skills.
+    </p>
+    <div class="hero-cta reveal">
+      <a href="#projects" class="btn btn-primary">See my work</a>
+      <a href="#contact" class="btn btn-ghost">Get in touch</a>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true">
+    <span></span>
+    <p>scroll</p>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">01 — About</p>
+    <h2>A little about me</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>
+        I'm a passionate Computer Science student interested in
+        <strong>AI, software development, and problem-solving</strong>.
+        I enjoy building real-world projects, learning new technologies, and
+        strengthening my skills in <strong>Data Structures and Algorithms</strong>.
+      </p>
+      <p>
+        My goal is to become a skilled software engineer and AI builder who
+        creates impactful solutions.
+      </p>
+
+      <ul class="quick-facts">
+        <li><span>🎓</span> B.Tech CSE (AI &amp; ML) at <strong>GLA University</strong></li>
+        <li><span>📍</span> Based in <strong>Mathura, India</strong></li>
+        <li><span>🎯</span> Focus: <strong>AI &amp; Machine Learning</strong></li>
+      </ul>
+    </div>
+
+    <div class="about-card reveal">
+      <div class="card-glow" aria-hidden="true"></div>
+      <p class="card-label">whoami</p>
+      <pre class="terminal">
+<span class="t-line"><span class="t-prompt">&gt;</span> name</span>
+<span class="t-out">Kapil Sharma</span>
+<span class="t-line"><span class="t-prompt">&gt;</span> role</span>
+<span class="t-out">B.Tech CSE (AI &amp; ML) Student</span>
+<span class="t-line"><span class="t-prompt">&gt;</span> stack</span>
+<span class="t-out">Python · Java · JS</span>
+<span class="t-line"><span class="t-prompt">&gt;</span> status</span>
+<span class="t-out t-status">open to opportunities</span></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SKILLS ===== -->
+<section id="skills" class="section section-alt">
+  <div class="section-head reveal">
+    <p class="eyebrow">02 — Skills</p>
+    <h2>What I work with</h2>
+  </div>
+
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <h3>Languages</h3>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">Java</span>
+        <span class="tag">C++</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">HTML/CSS</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <h3>Core CS</h3>
+      <div class="tag-row">
+        <span class="tag">Data Structures</span>
+        <span class="tag">Algorithms</span>
+        <span class="tag">DBMS</span>
+        <span class="tag">OOP</span>
+      </div>
+    </div>
+    <div class="skill-card reveal">
+      <h3>Tools &amp; AI/ML</h3>
+      <div class="tag-row">
+        <span class="tag tag-accent">NumPy / Pandas</span>
+        <span class="tag tag-accent">Scikit-learn</span>
+        <span class="tag tag-accent">Git &amp; GitHub</span>
+        <span class="tag tag-accent">MySQL</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section id="projects" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">03 — Projects</p>
+    <h2>Selected work</h2>
+  </div>
+
+  <div class="filter-row reveal">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="web">Web</button>
+    <button class="filter-btn" data-filter="python">Python</button>
+    <button class="filter-btn" data-filter="school">Coursework</button>
+  </div>
+
+  <div class="projects-grid" id="projects-grid">
+
+    <article class="project-card reveal" data-tags="python">
+      <div class="project-top">
+        <span class="project-num">01</span>
+        <div class="project-links">
+          <a href="#" aria-label="View code">code</a>
+          <a href="#" aria-label="View live demo">live</a>
+        </div>
+      </div>
+      <h3>AI Chatbot Assistant</h3>
+      <p>A Python-based chatbot that uses NLP techniques to understand user
+        queries and respond intelligently, built as a hands-on introduction
+        to conversational AI.</p>
+      <div class="tag-row small">
+        <span class="tag">Python</span>
+        <span class="tag">NLP</span>
+      </div>
+    </article>
+
+    <article class="project-card reveal" data-tags="python school">
+      <div class="project-top">
+        <span class="project-num">02</span>
+        <div class="project-links">
+          <a href="#" aria-label="View code">code</a>
+          <a href="#" aria-label="View live demo">live</a>
+        </div>
+      </div>
+      <h3>Movie Recommendation System</h3>
+      <p>A content-based recommendation engine built with Pandas and
+        scikit-learn that suggests similar movies based on genre and rating
+        patterns — a coursework project applying core ML concepts.</p>
+      <div class="tag-row small">
+        <span class="tag">Python</span>
+        <span class="tag">Machine Learning</span>
+      </div>
+    </article>
+
+    <article class="project-card reveal" data-tags="web school">
+      <div class="project-top">
+        <span class="project-num">03</span>
+        <div class="project-links">
+          <a href="#" aria-label="View code">code</a>
+          <a href="#" aria-label="View live demo">live</a>
+        </div>
+      </div>
+      <h3>Personal Portfolio Website</h3>
+      <p>This very site — a responsive portfolio built from scratch with
+        HTML, CSS, and JavaScript, including dark mode, scroll animations,
+        and a project filter.</p>
+      <div class="tag-row small">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="section section-alt">
+  <div class="section-head reveal">
+    <p class="eyebrow">04 — Contact</p>
+    <h2>Let's talk</h2>
+    <p class="contact-sub">
+      Have a role, project, or question in mind? Send a note below or reach
+      me directly at <a href="mailto:kapilsharma.dev@gmail.com">kapilsharma.dev@gmail.com</a>.
+    </p>
+  </div>
+
+  <form id="contact-form" class="contact-form reveal">
+    <div class="form-row">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+    </div>
+    <div class="form-row">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="jane@email.com" required>
+    </div>
+    <div class="form-row">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" placeholder="Say hello..." required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Send message</button>
+    <p id="form-status" class="form-status" aria-live="polite"></p>
+  </form>
+</section>
+
+<footer class="footer">
+  <p>Built by Kapil Sharma · <span id="year"></span></p>
+  <div class="footer-links">
+    <a href="#" aria-label="GitHub">GitHub</a>
+    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+    <a href="#" aria-label="Resume">Resume</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
